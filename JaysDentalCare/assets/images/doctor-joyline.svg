@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Dr Joyline Steffy">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071c3a"/><stop offset=".55" stop-color="#0b6070"/><stop offset="1" stop-color="#d6b36a"/></linearGradient>
+  <linearGradient id="light" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7fbfc"/><stop offset="1" stop-color="#d9f0f2"/></linearGradient>
+  <filter id="shadow"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#071c3a" flood-opacity=".18"/></filter>
+</defs>
+<title>Dr Joyline Steffy</title>
+
+<rect width="1200" height="800" fill="#f7fbfc"/>
+<circle cx="930" cy="170" r="270" fill="#577b8d" opacity=".16"/><circle cx="170" cy="720" r="300" fill="#d6b36a" opacity=".12"/>
+<g transform="translate(280 75)" filter="url(#shadow)">
+ <rect width="640" height="660" rx="52" fill="#fff"/>
+ <circle cx="320" cy="230" r="125" fill="#e9d1bd"/>
+ <path d="M185 235c8-120 60-175 135-175 82 0 133 65 140 175-43-50-90-72-140-72-54 0-98 23-135 72z" fill="#243750"/>
+ <path d="M205 580c13-139 86-221 115-221 29 0 102 82 115 221" fill="#577b8d"/>
+ <path d="M267 365l53 64 53-64 60 215H207z" fill="#fff"/>
+ <circle cx="320" cy="510" r="24" fill="#d6b36a"/>
+ <text x="320" y="628" text-anchor="middle" font-family="Georgia" font-size="32" fill="#071c3a">Clinical Team</text>
+</g>
+<circle cx="1010" cy="650" r="72" fill="#071c3a"/><text x="1010" y="670" text-anchor="middle" font-family="Arial" font-weight="700" font-size="52" fill="#fff">JS</text>
+
+</svg>

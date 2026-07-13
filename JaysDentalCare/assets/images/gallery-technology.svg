@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Digital dental technology">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071c3a"/><stop offset=".55" stop-color="#0b6070"/><stop offset="1" stop-color="#d6b36a"/></linearGradient>
+  <linearGradient id="light" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7fbfc"/><stop offset="1" stop-color="#d9f0f2"/></linearGradient>
+  <filter id="shadow"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#071c3a" flood-opacity=".18"/></filter>
+</defs>
+<title>Digital dental technology</title>
+<rect width="1200" height="800" fill="#071c3a"/><circle cx="950" cy="120" r="330" fill="#21a1a7" opacity=".25"/><g transform="translate(140 110)"><rect width="920" height="580" rx="45" fill="#fff" filter="url(#shadow)"/><rect x="80" y="75" width="500" height="340" rx="25" fill="#dff2f4"/><path d="M330 125c-80 0-117 65-108 142 7 58 40 87 61 144 18 52 32 72 47 72s29-20 47-72c21-57 54-86 61-144 9-77-28-142-108-142z" fill="#fff" stroke="#0b6070" stroke-width="13"/><rect x="650" y="95" width="180" height="180" rx="30" fill="#0b6070"/><circle cx="740" cy="185" r="50" fill="#d6b36a"/><rect x="650" y="320" width="180" height="110" rx="25" fill="#071c3a"/><rect x="230" y="475" width="460" height="34" rx="17" fill="#d6b36a"/></g>
+</svg>

@@ -1,0 +1,8 @@
+:root{
+  --navy:#071c3a;--navy-2:#0e3157;--teal:#0b6070;--teal-bright:#21a1a7;--gold:#d6b36a;--gold-dark:#a98235;
+  --bg:#f7fbfc;--surface:#fff;--text:#222b35;--muted:#667685;--border:#e8edf1;--danger:#b42318;
+  --shadow-sm:0 10px 30px rgba(7,28,58,.08);--shadow-md:0 22px 55px rgba(7,28,58,.13);--shadow-lg:0 35px 80px rgba(7,28,58,.18);
+  --radius-sm:14px;--radius-md:22px;--radius-lg:34px;--radius-xl:48px;
+  --container:1180px;--header-h:88px;--transition:all .3s cubic-bezier(.2,.8,.2,1);
+  --heading:'Playfair Display',Georgia,serif;--body:'Poppins',Arial,sans-serif;
+}

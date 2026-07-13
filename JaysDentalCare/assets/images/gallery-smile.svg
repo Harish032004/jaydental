@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Healthy confident smile">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071c3a"/><stop offset=".55" stop-color="#0b6070"/><stop offset="1" stop-color="#d6b36a"/></linearGradient>
+  <linearGradient id="light" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7fbfc"/><stop offset="1" stop-color="#d9f0f2"/></linearGradient>
+  <filter id="shadow"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#071c3a" flood-opacity=".18"/></filter>
+</defs>
+<title>Healthy confident smile</title>
+<rect width="1200" height="800" fill="#f7fbfc"/><circle cx="600" cy="400" r="310" fill="#dff2f4"/><path d="M315 390c70 180 200 270 285 270s215-90 285-270c-80 63-180 94-285 94s-205-31-285-94z" fill="#fff" stroke="#0b6070" stroke-width="18"/><path d="M450 435v120M525 465v128M600 478v125M675 465v128M750 435v120" stroke="#d7e5e8" stroke-width="12"/><circle cx="330" cy="180" r="82" fill="#d6b36a" opacity=".7"/><circle cx="920" cy="610" r="120" fill="#21a1a7" opacity=".18"/>
+</svg>

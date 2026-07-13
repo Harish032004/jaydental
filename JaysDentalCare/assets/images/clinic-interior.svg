@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Jays Dental Care facility">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071c3a"/><stop offset=".55" stop-color="#0b6070"/><stop offset="1" stop-color="#d6b36a"/></linearGradient>
+  <linearGradient id="light" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7fbfc"/><stop offset="1" stop-color="#d9f0f2"/></linearGradient>
+  <filter id="shadow"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#071c3a" flood-opacity=".18"/></filter>
+</defs>
+<title>Jays Dental Care facility</title>
+
+<rect width="1200" height="800" fill="#f7fbfc"/>
+<rect x="70" y="70" width="1060" height="660" rx="40" fill="#fff" filter="url(#shadow)"/>
+<rect x="130" y="130" width="420" height="520" rx="26" fill="#dff2f4"/>
+<rect x="600" y="130" width="470" height="220" rx="26" fill="#071c3a"/>
+<rect x="600" y="390" width="220" height="260" rx="26" fill="#0b6070"/>
+<rect x="850" y="390" width="220" height="260" rx="26" fill="#e6c77f"/>
+<circle cx="360" cy="390" r="126" fill="#fff"/><path d="M300 340c35-55 90-55 125 0M320 455c28 20 62 20 88 0" fill="none" stroke="#0b6070" stroke-width="18" stroke-linecap="round"/>
+<text x="835" y="245" text-anchor="middle" font-family="Georgia" font-size="42" fill="#fff">Modern. Calm. Precise.</text>
+
+</svg>

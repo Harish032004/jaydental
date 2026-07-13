@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Premium modern dental clinic interior">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071c3a"/><stop offset=".55" stop-color="#0b6070"/><stop offset="1" stop-color="#d6b36a"/></linearGradient>
+  <linearGradient id="light" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7fbfc"/><stop offset="1" stop-color="#d9f0f2"/></linearGradient>
+  <filter id="shadow"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#071c3a" flood-opacity=".18"/></filter>
+</defs>
+<title>Premium modern dental clinic interior</title>
+
+<rect width="1200" height="800" fill="url(#light)"/>
+<circle cx="1030" cy="100" r="360" fill="#21a1a7" opacity=".12"/><circle cx="150" cy="720" r="280" fill="#d6b36a" opacity=".13"/>
+<path d="M0 600 C240 500 390 680 620 570 S970 420 1200 540 V800H0Z" fill="#071c3a" opacity=".96"/>
+<g transform="translate(590 130)" filter="url(#shadow)">
+ <rect x="0" y="0" width="500" height="480" rx="34" fill="#fff"/>
+ <rect x="55" y="65" width="390" height="230" rx="24" fill="#eaf6f7"/>
+ <path d="M165 240 C195 150 305 150 335 240" fill="none" stroke="#0b6070" stroke-width="18" stroke-linecap="round"/>
+ <rect x="88" y="330" width="160" height="70" rx="24" fill="#0b6070"/><rect x="275" y="330" width="140" height="70" rx="24" fill="#d6b36a"/>
+ <circle cx="170" cy="365" r="12" fill="#fff"/><circle cx="345" cy="365" r="12" fill="#fff"/>
+</g>
+<g transform="translate(135 145)"><path d="M165 10c-89 0-126 61-126 133 0 66 29 108 69 161 21 28 33 73 57 73s36-45 57-73c40-53 69-95 69-161C291 71 254 10 165 10z" fill="#fff" filter="url(#shadow)"/><path d="M112 90c17-29 79-44 106 0" fill="none" stroke="#21a1a7" stroke-width="14" stroke-linecap="round"/><text x="165" y="448" text-anchor="middle" font-family="Georgia" font-size="36" fill="#071c3a">Care crafted around you</text></g>
+
+</svg>

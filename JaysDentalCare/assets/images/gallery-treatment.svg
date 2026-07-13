@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Advanced dental treatment">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071c3a"/><stop offset=".55" stop-color="#0b6070"/><stop offset="1" stop-color="#d6b36a"/></linearGradient>
+  <linearGradient id="light" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7fbfc"/><stop offset="1" stop-color="#d9f0f2"/></linearGradient>
+  <filter id="shadow"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#071c3a" flood-opacity=".18"/></filter>
+</defs>
+<title>Advanced dental treatment</title>
+<rect width="1200" height="800" fill="url(#light)"/><g transform="translate(110 100)" filter="url(#shadow)"><rect width="980" height="600" rx="44" fill="#fff"/><path d="M365 115c-106 0-155 85-143 188 9 76 53 115 80 190 25 68 44 94 63 94s38-26 63-94c27-75 71-114 80-190 12-103-37-188-143-188z" fill="#dff2f4" stroke="#0b6070" stroke-width="16"/><path d="M600 175h290M600 270h210M600 365h250" stroke="#071c3a" stroke-width="24" stroke-linecap="round"/><circle cx="744" cy="520" r="72" fill="#d6b36a"/><path d="M710 520l22 22 48-54" fill="none" stroke="#fff" stroke-width="18" stroke-linecap="round"/></g>
+</svg>
